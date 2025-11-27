@@ -1,0 +1,37 @@
+# Core utilities
+python-dotenv==1.0.1
+
+# LangChain ecosystem
+langchain==0.2.12
+langchain-core==0.2.27
+langchain-community==0.2.12
+langchain-openai==0.1.21
+langchain-chroma==0.1.2
+
+# Vector database
+chromadb==0.5.4
+
+# Document loading & processing
+unstructured==0.14.4
+pypdf==3.13.0          # robust PDF handling
+python-magic==0.4.27   # helpful for some unstructured loaders on Windows
+
+# Tokenization & OpenAI compatibility (optional if not using OpenAI)
+openai==1.40.3
+tiktoken==0.7.0
+
+# Embeddings & local models
+sentence-transformers==2.2.2
+transformers==4.34.0
+accelerate==0.22.0
+torch>=2.1.0            # if you have GPU, install CUDA-build; otherwise CPU build will be used
+
+# Optional local LLM connectors & tools
+ollama==0.0.8           # python client for Ollama (install Ollama separately: https://ollama.com)
+# If you plan to use other local model serving solutions, install their clients as needed.
+
+# Utilities
+python-multipart==0.0.5 # if you later build a web UI (optional)
+rich==13.4.2            # nicer CLI output (optional)
+
+
